@@ -1,5 +1,7 @@
 # BagItUp
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 BagItUp 是一个本地、单用户、Windows x64 优先的 Agent Skill 源码仓库，用于根据已有文案检索、下载、验证和整理视频素材。
 
 ## 项目定位
@@ -101,7 +103,7 @@ powershell -ExecutionPolicy Bypass -File scripts/cold_start_smoke.ps1
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
 
 ### Release integrity hardening
 
