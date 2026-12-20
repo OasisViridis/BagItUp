@@ -52,7 +52,7 @@ jobs:
   # Python 测试可运行；BagItUp 正式支持 Windows x64，不是 Linux 平台支持声明。
   # 固定版本调用：uses 引用版本必须等于 policy-ref（版本一致性）。
   themasterplan-check:
-    uses: OasisSaber/TheMasterplan/.github/workflows/themasterplan-check.yml@v4.0.0
+    uses: OasisViridis/TheMasterplan/.github/workflows/themasterplan-check.yml@v4.0.0
     with:
       # CI 专用入口：先安装 pytest/ruff（中央接口不安装调用方依赖），
       # 再调用权威验证入口 scripts/validate.sh。
