@@ -3,6 +3,8 @@ name = "bagitup"
 version = "0.1.0"
 description = "Portable video material collection toolkit for AI agents"
 requires-python = ">=3.11"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
